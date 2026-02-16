@@ -335,7 +335,7 @@ class TimingConfigValidator(BaseModel):
         description="Seconds for UI refresh (1-60)"
     )
     web_ui_port: PositiveInt = Field(
-        default=3000,
+        default=3738,
         ge=1024,
         le=65535,
         description="Web UI port number (1024-65535)"

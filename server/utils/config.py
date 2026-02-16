@@ -50,7 +50,7 @@ class TimingConfig:
     """Configuration for timing and delays."""
     auto_continue_delay: int = 3  # seconds between sessions
     web_ui_poll_interval: int = 5  # seconds for UI refresh
-    web_ui_port: int = 3000
+    web_ui_port: int = 3738
     sandbox_startup_timeout: int = 120  # seconds to wait for Docker sandbox to start
     initialization_max_retries: int = 2  # number of attempts if initialization fails to start
 

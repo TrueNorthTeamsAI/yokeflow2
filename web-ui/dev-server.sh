@@ -10,7 +10,7 @@ RED='\033[0;31m'
 NC='\033[0m' # No Color
 
 # Configuration
-PORT=3000
+PORT=${WEB_UI_PORT:-3738}
 MAX_RETRIES=3
 RETRY_DELAY=2
 

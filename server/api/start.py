@@ -30,8 +30,9 @@ if not is_postgresql_configured():
     print("3. Initialize database: python scripts/init_database.py --docker")
     print("="*60 + "\n")
 
-print("Starting API server on http://localhost:8000")
-print("API documentation available at http://localhost:8000/docs")
+api_port = int(os.environ.get("API_PORT", 8150))
+print(f"Starting API server on http://localhost:{api_port}")
+print(f"API documentation available at http://localhost:{api_port}/docs")
 print("\n[!]  Auto-reload is DISABLED")
 print("   You must manually restart the server to see code changes")
 print("\nPress Ctrl+C to stop the server")
@@ -42,7 +43,7 @@ print("="*60 + "\n")
 uvicorn.run(
     "server.api.app:app",
     host="0.0.0.0",
-    port=8000,
+    port=api_port,
     reload=False,  # DISABLED: Must manually restart to see code changes
     log_level="error"
 )
